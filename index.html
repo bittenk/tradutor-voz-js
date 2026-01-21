@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tradutor</title>
+</head>
+
+<body>
+    <div class="caixa-maior">
+        <textarea class="input-texto"></textarea>
+
+        <div class="controle">
+            <select class="idioma-origem">
+                <option value="pt-BR">Português</option>
+                <option value="en">Inglês</option>
+                <option value="de">Alemão</option>
+                <option value="ja">Japonês</option>
+            </select>
+
+            <button class="inverter">⇄</button>
+
+            <select class="idioma-destino">
+                <option value="en">Inglês</option>
+                <option value="pt-BR">Português</option>
+                <option value="de">Alemão</option>
+                <option value="ja">Japonês</option>
+            </select>
+
+            <button><img src="./assets/traduzir.svg" alt="traduzir" class="traduzir"></button>
+            <button><img src="./assets/microfone.svg" alt="microfone"  class="microfone" ></button>
+        </div>
+
+        <div class="resultado">
+            <h1 class="titulo-traducao">Tradução</h1>
+            <p class="traducao"></p>
+
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
